@@ -1,7 +1,7 @@
 require("dotenv").config();
 const WebSocket = require("ws");
 
-const planner = require("./agents/planner");
+const planner = require("./agents/Planner");
 const sceneAgent = require("./agents/sceneAgent");
 const lightingAgent = require("./agents/lightingAgent");
 const materialsAgent = require("./agents/materialsAgent");
